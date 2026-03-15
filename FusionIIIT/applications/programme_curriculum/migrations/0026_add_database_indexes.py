@@ -9,6 +9,7 @@ class Migration(migrations.Migration):
     
     dependencies = [
         ('programme_curriculum', '0025_update_minority_values'),
+        ('academic_procedures', '0009_auto_20250409_2128'),
     ]
 
     operations = [
